@@ -1,0 +1,2 @@
+En el perfila y la limpieza de datos, los duplicados los eliminé para no generar un análisis erróneo a la hora de cuantificarlo. Y los valores nulos decidí completar los valores como "No informado", en las columnas de clientes. 
+En la columna de productos en cuanto al precio lo reemplace por un valor lógico ya que es un dato crítico a la hora del análisis.
